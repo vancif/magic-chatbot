@@ -1,0 +1,36 @@
+# Secrets — never bake these into the image
+.env
+*.env
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Logs
+*.log
+
+# github stuff
+.github/
+
+# Local Chroma persistence
+.rag_chroma/
+
+# Saved Docker images
+*.img
+*.tar
+
+# Editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dev specific files
+docker-compose.yml

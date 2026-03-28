@@ -1,0 +1,19 @@
+AZURE_OPENAI_BASE_URL=https://url.to.service/openai/v1/
+AZURE_OPENAI_RESPONSES_DEPLOYMENT_NAME=gpt-5-mini
+AZURE_OPENAI_EMBEDDINGS_DEPLOYMENT_NAME=text-embedding-3-large
+AZURE_AI_API_KEY=<your_ai_api_key_here>
+MAGIC_CHATBOT_API_KEY=<your_secret_key_here>
+# Optional: absolute path to a PEM CA bundle used for ingestion URL downloads.
+# Use this when your network uses a custom enterprise root certificate.
+RAG_HTTP_CA_BUNDLE=
+# Optional: set to true only if your enterprise CA chain fails OpenSSL strict checks
+# (for example: "Basic Constraints of CA cert not marked critical").
+RAG_HTTP_RELAX_X509_STRICT=false
+# Optional: set to true to enable creation of custom.debug.log and write debug logs to it.
+# Logging is disabled by default.
+ENABLE_CUSTOM_DEBUG_LOG=false
+# Default log level is INFO
+LOG_LEVEL=INFO
+
+# ONLY FOR DEV!!!
+# CHROMA_PERSIST_DIR=./.rag_chroma
