@@ -4,4 +4,5 @@ __pycache__/
 *.pyc
 conversation_summary.txt
 .rag_chroma/
-*magic_chatbot*
+*.img
+
