@@ -1,0 +1,22 @@
+# Core Agent Framework package
+# Docs: https://github.com/microsoft/agent-framework/blob/main/README.md
+agent-framework
+
+# Azure Identity for AzureCliCredential / managed identity auth
+azure-identity
+
+# Environment variable loading
+python-dotenv
+
+# API server
+fastapi
+uvicorn[standard]
+
+# RAG ingestion + vector store
+openai
+httpx
+certifi
+chromadb
+
+# API requests
+requests
